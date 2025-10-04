@@ -30,7 +30,7 @@ This project provides a complete end-to-end workflow for a data science classifi
 * **Language:** `Python`
 * **Core Libraries:** `Pandas`, `Scikit-learn`
 * **Web Framework:** `Streamlit`
-* **Data Visualization:** `Matplotlib`, `Seaborn`
+* **Data Visualization:** `Matplotlib`
 * **Deployment:** `Streamlit Community Cloud`, `GitHub`
 
 ---
